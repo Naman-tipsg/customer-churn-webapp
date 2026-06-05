@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Customer Churn Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+<h1>AI Customer Churn Prediction</h1>
+
+<form action="/predict" method="post">
+
+<input type="number" step="any" name="1" placeholder="Account Length" required>
+
+<input type="number" step="any" name="2" placeholder="International Plan (0 or 1)" required>
+
+<input type="number" step="any" name="3" placeholder="Voice Mail Plan (0 or 1)" required>
+
+<input type="number" step="any" name="4" placeholder="Number Vmail Messages" required>
+
+<input type="number" step="any" name="5" placeholder="Total Day Minutes" required>
+
+<input type="number" step="any" name="6" placeholder="Total Evening Minutes" required>
+
+<input type="number" step="any" name="7" placeholder="Total Night Minutes" required>
+
+<input type="number" step="any" name="8" placeholder="Total International Minutes" required>
+
+<input type="number" step="any" name="9" placeholder="Customer Service Calls" required>
+
+<input type="number" step="any" name="10" placeholder="Total Day Calls" required>
+
+<button type="submit">Predict</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
